@@ -18,6 +18,7 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
      - returns a `Point`
 * In the method `solve` implement the intersection of circles [1], [2]
 * Declare a constant (as `static final` field) for `pi` instead of `Math.pi`.
+* Create a class with the main method and test the functionality of the previous points.
 
 ### Resources
 1. http://mathworld.wolfram.com/Circle-CircleIntersection.html
