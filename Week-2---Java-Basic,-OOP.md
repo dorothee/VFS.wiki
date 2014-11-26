@@ -26,7 +26,7 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
        - where `(0, 1)` is the center of the circle and `0.7` is its radius
     - `myCircle.toString()` should output: `(0, 1; 43.9822)`
 * In the main class create a collection of circle objects using java collections [6]
-    - sort the collection by their area using a `Comparator` [7] 
+    - sort the collection by their length using a `Comparator` [7] 
     - print the sorted collection using the `toString()` method of `Circle`
  
 
