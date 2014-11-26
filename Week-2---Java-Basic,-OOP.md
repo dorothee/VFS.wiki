@@ -1,3 +1,4 @@
+
 ### Objective
 Learn using java basic concepts to declare classes, constructors, refer to its fields and use constants.
 
@@ -28,7 +29,11 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
 * In the main class create a collection of circle objects using java collections [6]
     - sort the collection by their length using a `Comparator` [7] 
     - print the sorted collection using the `toString()` method of `Circle`
- 
+
+***
+### Diary (filled by the student)
+
+***
 
 ### Resources
 1. http://mathworld.wolfram.com/Circle-CircleIntersection.html
@@ -37,3 +42,5 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
 5. http://www.javabeginner.com/learn-java/java-constructors
 6. http://www.vogella.com/tutorials/JavaCollections/article.html
 7. http://tutorials.jenkov.com/java-collections/sorting.html
+
+
