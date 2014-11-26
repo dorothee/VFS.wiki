@@ -20,8 +20,19 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
 * Declare a constant (as `static final` field) for `pi` instead of `Math.pi`.
 * Create a class with the main method and test the functionality of the previous points.
 
+### Bonus
+* In the `Circle` class, override  `toString()` method to print `(x, y; length)`
+    - for example, for an object `Circle myCircle = new Circle(new Point(0, 1), 0.7)` where `(0, 1)` are the center of the circle and `0.7` is its radius
+    - by calling `myCircle.toString()` the output should be: `(0, 1; 43.9822)`
+* In the main class create a collection of circle objects using a java collections [6]
+    - sort them by their area using a `Comparator` [7] 
+    - print the sorted collection using the `toString()` of `Circle`
+ 
+
 ### Resources
 1. http://mathworld.wolfram.com/Circle-CircleIntersection.html
 2. http://math.stackexchange.com/questions/256100/how-can-i-find-the-points-at-which-two-circles-intersect
 4. http://en.wikipedia.org/wiki/Circle
 5. http://www.javabeginner.com/learn-java/java-constructors
+6. http://www.vogella.com/tutorials/JavaCollections/article.html
+7. http://tutorials.jenkov.com/java-collections/sorting.html
