@@ -8,6 +8,10 @@ During the first week, we'll get acquainted with git, developing tools and the l
 * create a HelloWorld class in the project
 * and try to make your first commit [2]
 
+***
+### Diary (filled by the student)
+
+***
 ### Resources
 1. https://help.github.com/articles/generating-ssh-keys/
 2. http://www.vogella.com/tutorials/EclipseGit/article.html
