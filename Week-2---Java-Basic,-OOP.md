@@ -23,7 +23,7 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
 ### Bonus
 * In the `Circle` class, override the `toString()` method to print `(x, y; length)`
     - for example, `Circle myCircle = new Circle(new Point(0, 1), 0.7)` 
-       - where `(0, 1)` are the center of the circle and `0.7` is its radius
+       - where `(0, 1)` is the center of the circle and `0.7` is its radius
     - `myCircle.toString()` should output: `(0, 1; 43.9822)`
 * In the main class create a collection of circle objects using java collections [6]
     - sort the collection by their area using a `Comparator` [7] 
