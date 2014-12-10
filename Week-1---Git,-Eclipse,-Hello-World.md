@@ -10,6 +10,7 @@ During the first week, we'll get acquainted with git, developing tools and the l
 
 ***
 ### Diary (filled by the student)
+I downloaded Git, Eclipse with eGit plugin and created ´HelloWorld´ class to test git functions like commiting code. eGit is great tool, because I didn´t know about it before and I commited code from Git Bash console, what is less convinient.
 
 ***
 ### Resources
