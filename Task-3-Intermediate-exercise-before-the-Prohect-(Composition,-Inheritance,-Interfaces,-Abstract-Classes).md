@@ -13,15 +13,14 @@ During this task we'll get more used to Java language in order to be able to imp
     }
 }`
 
-`class Book {`
-    `private Page[] pages;`
-
-    `public Book(int dim, String title) {`
-       `pages = new Page[dim];`
-       `for (int i=0; i < dim; i++)`
-           `pages[i] = new Page("Pagina " + i, i);`
-    `}`
-`}`
+`class Book {
+    private Page[] pages;
+    public Book(int dim, String title) {
+       pages = new Page[dim];
+       for (int i=0; i < dim; i++)
+           pages[i] = new Page("Page " + i, i);
+    }
+}`
 ## Inheritance
 `class Instrument {`
     `public void play() {}`
