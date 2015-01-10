@@ -3,15 +3,15 @@ During this task we'll get more used to Java language in order to be able to imp
 
 # Composition and Inheritance
 ## Composition
-`class Page {`
-    `private String content;`
-    `public int no;`
+`class Page {
+    private String content;
+    public int no;`
 
-    `public Page(String c, int no) {`
-       `this.content = c;`
-       `this.no      = no;`
-    `}`
-`}`
+    `public Page(String c, int no) {
+       this.content = c;
+       this.no      = no;
+    }
+}`
 
 `class Book {`
     `private Page[] pages;`
