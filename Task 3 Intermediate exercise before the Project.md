@@ -2,6 +2,7 @@
 During this task we'll get more used to Java language in order to be able to implement a larger project.
 
 _**Composition and Inheritance**_
+
 _Composition - > has a_
 
     class Page {
@@ -21,7 +22,9 @@ _Composition - > has a_
                 pages[i] = new Page("Page " + i, i);
         }
     }
+
 _Inheritance - > is a_
+
     class Instrument {
         public void play() {}
 
