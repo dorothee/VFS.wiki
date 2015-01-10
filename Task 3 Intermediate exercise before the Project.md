@@ -109,15 +109,15 @@ _**Abstract classes**_
     }
 
 ### Tasks
-* Implement the interface Task defined in our project with the following 3 classes
-  - MessageTask class: 
+* Implement the interface Command defined in our project with the following 3 classes
+  - MessageCommand class: 
      - define a message field in the constructor
      - in the execute() method print out the message
-  - RandomNumberTask:
+  - RandomNumberCommand:
     - contains a number field max
     - initialize max with a maximum value in the constructor
     - in the execute() generate a random number and print it out -- use [Math.random()](http://docs.oracle.com/javase/7/docs/api/java/lang/Math.html#random%28%29)
-  - GlobalCounterTask:
+  - GlobalCounterCommand:
       - declare a static field and initialize it with 0
       - in the execute() increment the field with 1 and print out the result 
 
