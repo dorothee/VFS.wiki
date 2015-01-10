@@ -64,3 +64,12 @@ During this task we'll get more used to Java language in order to be able to imp
                    instruments[i].letRing();
            }
      }
+
+# Abstract classes
+    abstract class Instrument {
+        abstract void play();
+        ...
+    }
+    class Strings extends Instrument {
+        ...
+    }
