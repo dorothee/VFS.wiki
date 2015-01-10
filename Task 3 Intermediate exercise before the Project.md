@@ -21,7 +21,7 @@ During this task we'll get more used to Java language in order to be able to imp
                 pages[i] = new Page("Page " + i, i);
         }
     }
-## Inheritance
+## Inheritance - > is a
     class Instrument {
         public void play() {}
 
