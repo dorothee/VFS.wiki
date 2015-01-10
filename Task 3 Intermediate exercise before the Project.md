@@ -68,7 +68,8 @@ _Inheritance - > is a_
            }
      }
 
-### Abstract classes
+_**Abstract classes**_
+
     abstract class Instrument {
         abstract void play();
         ...
@@ -76,7 +77,9 @@ _Inheritance - > is a_
     class Strings extends Instrument {
         ...
     }
-### Interfaces
+
+**_Interfaces_**
+
     interface Instrument {
 
         // Cannot have method definitions:
@@ -105,7 +108,7 @@ _Inheritance - > is a_
          }
     }
 
-# Tasks
+### Tasks
 * Implement the interface Task defined in our project with the following 3 classes
   - MessageTask class: 
      - define a message field in the constructor
@@ -123,4 +126,5 @@ _Inheritance - > is a_
 ***
 
 ### Resources
+[Interfaces vs Abstract classes](http://mindprod.com/jgloss/interfacevsabstract.html)
   
