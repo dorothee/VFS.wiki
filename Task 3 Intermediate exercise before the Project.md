@@ -109,7 +109,7 @@ _**Abstract classes**_
     }
 
 ### Tasks
-* Implement the interface Command defined in our project with the following 3 classes
+* Implement the interface ICommand defined in our project with the following 3 classes
   - MessageCommand class: 
      - define a message field in the constructor
      - in the execute() method print out the message
