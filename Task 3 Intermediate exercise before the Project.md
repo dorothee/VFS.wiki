@@ -92,10 +92,10 @@ During this task we'll get more used to Java language in order to be able to imp
         public void tune() {}
     }
 
-   class Cello extends Strings {
-       public void play() {
-            System.out.println("Cello playing");
-        }
-   }
+    class Cello extends Strings {
+        public void play() {
+             System.out.println("Cello playing");
+         }
+    }
 
   
