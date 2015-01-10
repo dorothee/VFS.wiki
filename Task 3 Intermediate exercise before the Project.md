@@ -2,7 +2,7 @@
 During this task we'll get more used to Java language in order to be able to implement a larger project.
 
 # Composition and Inheritance
-## Composition - > has a
+### Composition - > has a
 
     class Page {
          private String content;
@@ -21,7 +21,7 @@ During this task we'll get more used to Java language in order to be able to imp
                 pages[i] = new Page("Page " + i, i);
         }
     }
-## Inheritance - > is a
+### Inheritance - > is a
     class Instrument {
         public void play() {}
 
@@ -65,7 +65,7 @@ During this task we'll get more used to Java language in order to be able to imp
            }
      }
 
-# Abstract classes
+### Abstract classes
     abstract class Instrument {
         abstract void play();
         ...
@@ -73,7 +73,7 @@ During this task we'll get more used to Java language in order to be able to imp
     class Strings extends Instrument {
         ...
     }
-# Interfaces
+### Interfaces
     interface Instrument {
 
         // Cannot have method definitions:
@@ -83,12 +83,16 @@ During this task we'll get more used to Java language in order to be able to imp
     }
 
     class Strings implements Instrument {
+        
+        @Override
         public void play() {
              System.out.println("Strings playing");
         }
+        @Override 
         public String what() {
             return "Strings";
         }
+        @Override
         public void tune() {}
     }
 
@@ -98,4 +102,16 @@ During this task we'll get more used to Java language in order to be able to imp
          }
     }
 
+# Tasks
+* Implement the interface Task defined in our project with the following 3 classes
+  - MessageTask class: 
+     - define a message field in the constructor
+     - in the execute() method print out the message
+  - RandomNumberTask:
+    - contains a number field max
+    - initialize max with a maximum value in the constructor
+    - in the execute() generate a random number and print it out -- use [Math.random()](http://docs.oracle.com/javase/7/docs/api/java/lang/Math.html#random%28%29)
+  - GlobalCounterTask:
+      - declare a static field and initialize it with 0
+      - in the execute() increment the field with 1 and print out the result 
   
