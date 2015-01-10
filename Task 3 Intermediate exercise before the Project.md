@@ -73,3 +73,29 @@ During this task we'll get more used to Java language in order to be able to imp
     class Strings extends Instrument {
         ...
     }
+# Interfaces
+    interface Instrument {
+
+        // Cannot have method definitions:
+        void play(); // Automatically public
+        String what();
+        void tune();
+    }
+
+    class Strings implements Instrument {
+        public void play() {
+             System.out.println("Strings playing");
+        }
+        public String what() {
+            return "Strings";
+        }
+        public void tune() {}
+    }
+
+   class Cello extends Strings {
+       public void play() {
+            System.out.println("Cello playing");
+        }
+   }
+
+  
