@@ -1,8 +1,8 @@
-# Objectives
+### Objectives
 During this task we'll get more used to Java language in order to be able to implement a larger project.
 
-# Composition and Inheritance
-### Composition - > has a
+_**Composition and Inheritance**_
+_Composition - > has a_
 
     class Page {
          private String content;
@@ -21,7 +21,7 @@ During this task we'll get more used to Java language in order to be able to imp
                 pages[i] = new Page("Page " + i, i);
         }
     }
-### Inheritance - > is a
+_Inheritance - > is a_
     class Instrument {
         public void play() {}
 
@@ -114,4 +114,10 @@ During this task we'll get more used to Java language in order to be able to imp
   - GlobalCounterTask:
       - declare a static field and initialize it with 0
       - in the execute() increment the field with 1 and print out the result 
+
+### Diary (filled by the student)
+
+***
+
+### Resources
   
