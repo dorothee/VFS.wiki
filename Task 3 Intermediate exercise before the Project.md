@@ -2,7 +2,7 @@
 During this task we'll get more used to Java language in order to be able to implement a larger project.
 
 # Composition and Inheritance
-## Composition
+## Composition - > has a
 
     class Page {
          private String content;
