@@ -21,4 +21,21 @@ The `INode` is the super-class for the file objects and contains the fields:
 
 The classes `Root`, `Directory` and `File` will extend the `INode` class.
 
+The commands of the VFS are defined in the interface `ICommand` and implemented in the class `FileCommand`.
+VFS receives instructions in the following format:
+    `<command> <type> <name>`
+in which:
+* `<command>` is the operation that has to be executed on the file; this can be one of supported commands mentioned above;
+* `<type>` can be root, directory or file
+* `<name>` is the name of the file or directory
+For example:
+    ``
+If the program receives a command which is not supported on the `<type>` it should print out an error message.
+
+For example:
+
+
+The program waits for instructions from the command line.
+
+### Task 1
 
