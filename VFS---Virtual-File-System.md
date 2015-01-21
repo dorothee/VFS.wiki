@@ -55,15 +55,15 @@ Create a class called `Test` with the `main` method that reads a `String` contai
 
 For example:
 
-    ```
+```
      > word1 word2 word3
-    ```
+```
 
 Prints out
 
-    ```
+```
      $ word1
      $ word2
      $ word3
-    ```
+```
 
