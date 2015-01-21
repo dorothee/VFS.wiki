@@ -29,20 +29,33 @@ in which:
 * `<type>` can be root, directory or file
 * `<name>` is the name of the file or directory
 * `[content]` is optional -- it is used to write the content in the file
-For example:
+
+The program waits for instructions from the command line. For example:
      ```
      > create directory /root/music
      $ "Directory music created"
-     $ create file /root/music/a.mp3
-     > "File /root/music/a.mp3 created"
-     $ "bla bla bla on file /root/music/a.mp3"
+     > create file /root/music/a.mp3
+     $ "File /root/music/a.mp3 created"
+     > write /root/music/a.mp3 "bla bla bla"
+     $ "wrote 'bla bla bla' on file /root/music/a.mp3"
+     > read /root/music/a.mp3
+     $ 'bla bla bla'
      ```
 If the program receives a command which is not supported on the `<type>` it should print out an error message.
 
-For example:
-
-
-The program waits for instructions from the command line.
+The program exits when receives command `exit`.
 
 ### Task 1
+Create a class called `Test` with the `main` method that reads a `String` containing multiple words from the command line, trims the String and outputs word by word on separated lines.
+
+For example:
+    ```
+     > word1 word2 word3
+    ```
+Prints out
+    ```
+     $ word1
+     $ word2
+     $ word3
+    ```
 
