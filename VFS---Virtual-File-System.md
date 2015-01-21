@@ -49,10 +49,13 @@ The program exits when receives command `exit`.
 Create a class called `Test` with the `main` method that reads a `String` containing multiple words from the command line, trims the String and outputs word by word on separated lines.
 
 For example:
+
     ```
      > word1 word2 word3
     ```
+
 Prints out
+
     ```
      $ word1
      $ word2
