@@ -31,8 +31,8 @@ in which:
 * `[content]` is optional -- it is used to write the content in the file
 For example:
      
-     $ create directory /root/music
-     $ Directory music created
+     $     create directory /root/music
+     $     Directory music created
      $ create file /root/music/a.mp3
      $ "bla bla bla on file /root/music/a.mp3"
 
