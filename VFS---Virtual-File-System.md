@@ -42,6 +42,7 @@ The program waits for instructions from the command line. For example:
      > read /root/music/a.mp3
      $ 'bla bla bla'
      ```
+
 If the program receives a command which is not supported on the `<type>` it should print out an error message.
 
 The program exits when receives command `exit`.
