@@ -35,13 +35,16 @@ The program waits for instructions from the command line. For example:
 ```
      > create directory /root/music
      $ "Directory music created"
+
      > create file /root/music/a.mp3
      $ "File /root/music/a.mp3 created"
+
      > write /root/music/a.mp3 "bla bla bla"
      $ "wrote 'bla bla bla' on file /root/music/a.mp3"
+
      > read /root/music/a.mp3
      $ 'bla bla bla'
-     ```
+```
 
 If the program receives a command which is not supported on the `<type>` it should print out an error message.
 
