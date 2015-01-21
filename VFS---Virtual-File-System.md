@@ -31,7 +31,8 @@ in which:
 * `[content]` is optional -- it is used to write the content in the file
 
 The program waits for instructions from the command line. For example:
-     ```
+     
+```
      > create directory /root/music
      $ "Directory music created"
      > create file /root/music/a.mp3
