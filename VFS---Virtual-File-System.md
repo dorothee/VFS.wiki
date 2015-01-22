@@ -67,6 +67,8 @@ Prints out
      $ word3
 ```
 
+Program exists when reading the word `exit`.
+
 ### Resources
 [Read text from the command line](http://alvinalexander.com/java/edu/pj/pj010005)
 
