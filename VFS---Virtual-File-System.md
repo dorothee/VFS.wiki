@@ -51,7 +51,7 @@ If the program receives a command which is not supported on the `<type>` it shou
 The program exits when receives command `exit`.
 
 ### Task 1
-Create a class called `Test` with the `main` method that reads a `String` containing multiple words from the command line, trims the String and outputs word by word on separated lines.
+Create in the class called `Main` the `main` method that reads a `String` containing multiple words from the command line, trims the String and outputs word by word on separated lines.
 
 For example:
 
@@ -67,3 +67,6 @@ Prints out
      $ word3
 ```
 
+### Resources
+[Read text from the command line](http://alvinalexander.com/java/edu/pj/pj010005)
+[Splitting a String in Java](http://stackoverflow.com/questions/7899525/how-to-split-a-string-by-space)
