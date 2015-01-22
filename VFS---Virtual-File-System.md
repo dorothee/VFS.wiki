@@ -69,4 +69,5 @@ Prints out
 
 ### Resources
 [Read text from the command line](http://alvinalexander.com/java/edu/pj/pj010005)
+
 [Splitting a String in Java](http://stackoverflow.com/questions/7899525/how-to-split-a-string-by-space)
