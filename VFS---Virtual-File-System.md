@@ -14,14 +14,15 @@ The commands the VFS supports are:
 * `execute file`
 * `ls directory`
 
-The `INode` is the super-class for the file objects and contains the fields:
+For the implementation of the nodes (files and directories), the `INode` super-class will be used. `INode` contains the following fields:
 * `name` (`String`)
 * `type` (`enum` Type)
 * `content` (`String`), if it is a `File` type
 
 The classes `Root`, `Directory` and `File` will extend the `INode` class.
 
-The commands of the VFS are defined in the interface `ICommand` and implemented in the class `FileCommand`.
+For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
+
 VFS receives instructions in the following format:
     `<command> <type> <name> [content]`
 in which:
