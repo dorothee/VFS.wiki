@@ -122,7 +122,7 @@ _**Abstract classes**_
       - in the execute() increment the field with 1 and print out the result 
 
 ### Diary (filled by the student)
-
+Task from that week was rather easy, but I learnt useful things such as Composition and Inheritance, Abstract classes and Interfaces. Before exercise I met with my mentor on Skype and she explained me particluar concepts, what was very useful and make everything clear. Her advices helped me a lot during implementation of short program, which uses all of problems mentioned before.
 ***
 
 ### Resources
