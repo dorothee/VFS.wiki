@@ -32,6 +32,7 @@ Learn using java basic concepts to declare classes, constructors, refer to its f
 
 ***
 ### Diary (filled by the student)
+I started developing my code about Cycles, but I´ve broke somehow my computer and lost all the data. It is not working now, so week 2 deleyed to week 3 unfortunately, because I have to use computers at university until I will find anybody who could recover my hardware. Finaly I have done that part, learning about packages, classes, set() and get() functions, constructors. Moreover I reminded formulas for cicles intersection and used new library Math.
 
 ***
 
