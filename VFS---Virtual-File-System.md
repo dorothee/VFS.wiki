@@ -48,6 +48,7 @@ The program exits when receives command `exit`.
 For the implementation, I defined several interfaces and classes. Use them to implement the functionality.
 
 **`IEntry`** 
+
 The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
 `IEntry` contains the following fields:
 * `name` (`String`)
@@ -66,6 +67,9 @@ Define a class `FileCommand` to implemented the functions from the interface.
 
 `Node` 
 
+The class `Node` is used to implement the tree structure and contains the following fields:
+* `IEntry nodeEntry`
+* `List<Node> children`
 
 
 ### Task 1
@@ -95,6 +99,7 @@ Program exists when reading the word `exit`.
 
 ### Task 2 - Implementation of Tree Structure
 
+**_Tree Structure_**
 In computer science, a tree is a widely used abstract data type (ADT) or data structure implementing this ADT that simulates a hierarchical tree structure, with a root value and subtrees of children, represented as a set of linked nodes.
 
 ![](https://github.com/dorothee/VFS/blob/master/images/Tree_diag.png)
