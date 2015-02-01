@@ -43,8 +43,9 @@ If the program receives a command which is not supported on the `<type>` it shou
 The program exits when receives command `exit`.
 
 ***
+### Implementation
 
-For the implementation, several interfaces will be used (which are already defined in the project package).
+For the implementation, I defined several interfaces and classes. Use them to implement the functionality.
 
 **`IEntry`** 
 The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
@@ -56,9 +57,14 @@ A File should contains also
 
 * `content` (`String`), if it is a `File` type
 
+**`ICommand`**
 
+`ICommand` interface is used for the implementation of the commands of the VFS. 
+Define a class `FileCommand` to implemented the functions from the interface.
 
-For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
+**`Node`**
+
+`Node` 
 
 
 
