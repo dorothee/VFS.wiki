@@ -111,7 +111,13 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
    - the type (`create`/`delete`/`write`/etc) 
    - the nodes given in the path 
    - the content
-   - for example if receiving `create file /root/music/a.mp3`, the command is `create`, path has 2 nodes (`root` and `music`) and the `node` that needs to be inserted is a file with the name `a.mp3`
+  For example if receiving 
+```
+ > create file /root/music/a.mp3
+```
+   - the command is `create` 
+   - path has 2 nodes (`root` and `music`) 
+   - the `node` that needs to be inserted is a file with the name `a.mp3`
 * Implement the functions:
    - `create file` - insert a new node (File type)
    - `create directory` - insert a new node (Directory type)
