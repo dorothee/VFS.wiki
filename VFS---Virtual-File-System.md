@@ -64,8 +64,6 @@ Define a class `FileCommand` to implemented the functions from the interface.
 
 **`Node`**
 
-`Node` 
-
 The class `Node` is used to implement the tree structure and contains the following fields:
 * `IEntry nodeEntry`
 * `List<Node> children`
