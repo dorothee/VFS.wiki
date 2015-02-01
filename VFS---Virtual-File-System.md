@@ -8,7 +8,6 @@ The commands the VFS supports are:
 * `write file`
 * `create file`
 * `create directory` 
-* `create file`
 * `delete file`
 * `delete directory`
 * `execute file`
@@ -100,8 +99,20 @@ Program exists when reading the word `exit`.
 ### Task 2 - Implementation of Tree Structure
 
 **_Tree Structure_**
+
 In computer science, a tree is a widely used abstract data type (ADT) or data structure implementing this ADT that simulates a hierarchical tree structure, with a root value and subtrees of children, represented as a set of linked nodes.
 
 ![](https://github.com/dorothee/VFS/blob/master/images/Tree_diag.png)
+
+**_Tasks_**
+
+* Extend the implementation in the first task to receive continuously commands from the console;
+* Stop the program when receiving `exit` 
+* Otherwise, check if the received command is valid (one from the list)
+* Implement the functions 
+** `create file`
+** `create directory`
+** `delete file`
+** `delete directory`
 
 
