@@ -16,7 +16,7 @@ The commands the VFS supports are:
 
 For the implementation, several interfaces will be used (which are already defined in the project package).
 
-** `IEntry` **  interface used for files and directories
+**`IEntry`**  interface used for files and directories
 The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
 `IEntry` contains the following fields:
 * `name` (`String`)
