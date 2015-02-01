@@ -19,7 +19,7 @@ For the implementation of the nodes (files and directories), the `INode` super-c
 * `type` (`enum` Type)
 * `content` (`String`), if it is a `File` type
 
-The classes `Root`, `Directory` and `File` will extend the `INode` interface.
+The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
 
 For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
 
@@ -76,5 +76,10 @@ Program exists when reading the word `exit`.
 [Splitting a String in Java](http://stackoverflow.com/questions/7899525/how-to-split-a-string-by-space)
 
 
-### Task 2
+### Task 2 - Implementation of Tree Structure
+
+In computer science, a tree is a widely used abstract data type (ADT) or data structure implementing this ADT that simulates a hierarchical tree structure, with a root value and subtrees of children, represented as a set of linked nodes.
+
+![](https://github.com/dorothee/VFS/blob/master/images/Tree_diag.png)
+
 
