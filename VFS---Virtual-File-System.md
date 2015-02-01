@@ -14,13 +14,19 @@ The commands the VFS supports are:
 * `execute file`
 * `ls directory`
 
-For the implementation of the nodes (files and directories), the `IEntry` super-class will be used. `IEntry` contains the following fields:
+For the implementation, several interfaces will be used (which are already defined in the project package).
+
+** `IEntry` **  interface used for files and directories
+The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
+`IEntry` contains the following fields:
 * `name` (`String`)
 * `type` (`enum` Type)
-A File contains also
+
+A File should contains also
+
 * `content` (`String`), if it is a `File` type
 
-The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
+
 
 For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
 
