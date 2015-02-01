@@ -110,9 +110,9 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
 * Stop the program when receiving `exit` 
 * Check if the received command is valid (one from the list)
 * Implement the functions:
-   - `create file`
-   - `create directory`  
-   - `delete file`
-   - `delete directory`
+   - `create file` - insert a new node (File type)
+   - `create directory` - insert a new node (Directory type)
+   - `delete file` - delete a node 
+   - `delete directory` - delete a node 
 
 
