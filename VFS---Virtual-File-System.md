@@ -108,9 +108,10 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
 
 * Extend the implementation in the first task to receive continuously commands from the console;
 * Stop the program when receiving `exit` 
-* Otherwise, check if the received command is valid (one from the list)
-* Implement the functions 
-** `create file`
+* Check if the received command is valid (one from the list)
+* Implement the functions:
+* * `create file`
+** 
 ** `create directory`
 ** `delete file`
 ** `delete directory`
