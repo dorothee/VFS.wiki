@@ -14,9 +14,10 @@ The commands the VFS supports are:
 * `execute file`
 * `ls directory`
 
-For the implementation of the nodes (files and directories), the `INode` super-class will be used. `INode` contains the following fields:
+For the implementation of the nodes (files and directories), the `IEntry` super-class will be used. `IEntry` contains the following fields:
 * `name` (`String`)
 * `type` (`enum` Type)
+A File contains also
 * `content` (`String`), if it is a `File` type
 
 The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
