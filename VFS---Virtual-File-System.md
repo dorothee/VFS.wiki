@@ -14,22 +14,6 @@ The commands the VFS supports are:
 * `execute file`
 * `ls directory`
 
-For the implementation, several interfaces will be used (which are already defined in the project package).
-
-**`IEntry`**  interface used for files and directories
-The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
-`IEntry` contains the following fields:
-* `name` (`String`)
-* `type` (`enum` Type)
-
-A File should contains also
-
-* `content` (`String`), if it is a `File` type
-
-
-
-For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
-
 VFS receives instructions in the following format:
     `<command> <type> <name> [content]`
 in which:
@@ -57,6 +41,26 @@ The program waits for instructions from the command line. For example:
 If the program receives a command which is not supported on the `<type>` it should print out an error message.
 
 The program exits when receives command `exit`.
+
+***
+
+For the implementation, several interfaces will be used (which are already defined in the project package).
+
+**`IEntry`** 
+The classes `Root`, `Directory` and `File` will extend the `IEntry` interface.
+`IEntry` contains the following fields:
+* `name` (`String`)
+* `type` (`enum` Type)
+
+A File should contains also
+
+* `content` (`String`), if it is a `File` type
+
+
+
+For the implementation of the commands of the VFS the interface `ICommand` will be used. Use the class `FileCommand` to implemented the functions from the interface.
+
+
 
 ### Task 1
 Create in the class called `Main` the `main` method that waits for a `String` from the console in a continous loop; the received String contains multiple words; the program trims the String and outputs word by word on separated lines.
