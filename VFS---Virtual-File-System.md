@@ -128,4 +128,7 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
    - `delete file` - delete a node 
    - `delete directory` - delete a node 
 
+### Resources
+[Tree Structure on Wiki](http://en.wikipedia.org/wiki/Tree_%28data_structure%29)
+[Depth first search](http://en.wikipedia.org/wiki/Depth-first_search)
 
