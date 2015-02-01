@@ -113,8 +113,8 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
    - the content
   
 For example if receiving 
-*
-```
+
+*```
  > create file /root/music/a.mp3
 ```
   - the command is `create` 
