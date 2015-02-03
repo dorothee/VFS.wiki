@@ -122,6 +122,10 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
    - path has 2 nodes (`root` and `music`) 
    - the `node` that needs to be inserted is a file with the name `a.mp3`
 
+* Define the classes 
+    - `Root`, `Directory` and `File` that will implement the `IEntry` interface
+    - `FileCommand` that will implement the interface `ICommand`
+
 * Implement the functions:
    - `create file` - insert a new node (File type)
    - `create directory` - insert a new node (Directory type)
