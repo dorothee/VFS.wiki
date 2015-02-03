@@ -124,7 +124,7 @@ In computer science, a tree is a widely used abstract data type (ADT) or data st
 
 * Define the classes 
     - `Root`, `Directory` and `File` that will implement the `IEntry` interface
-    - `FileCommand` that will implement the interface `ICommand`
+* Define your interface `ICommand` with the prototype functions on the files and then define the class `FileCommand` that will implement the interface 
 
 * Implement the functions:
    - `create file` - insert a new node (File type)
